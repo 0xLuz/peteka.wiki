@@ -12,6 +12,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar, massa eu
 - [Requsito 4]()
 - ...
 
+## Classes do Modelo de domínio
+
+![diagrama de classes](https://raw.githubusercontent.com/JoabMendes/peteka/6999cb0beeef708e86351e7efedd4fe7eaf70152/src/main/java/br/edu/ifrn/dominio/docs/Modelo_de_Dominio_Peteka.png)
+
+
 ##Casos de Uso:
 
 - [Caso de uso 1]()
