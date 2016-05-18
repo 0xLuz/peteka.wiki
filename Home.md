@@ -2,7 +2,7 @@
 
 ##Descrição:
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar, massa eu facilisis mattis, ligula nisl auctor purus, vitae aliquet enim orci vitae velit. Ut aliquam erat non urna mattis, ut interdum ipsum malesuada. Etiam id mollis mauris. Ut condimentum neque et lectus feugiat, ac finibus erat pulvinar. Aenean id erat at magna aliquet interdum tempor sit amet neque. Fusce pellentesque tellus et arcu tempor posuere id sit amet justo. Cras vitae mauris finibus, efficitur est vitae, sagittis mi. Nulla sed ante suscipit, interdum tortor at, mattis elit. Sed blandit tortor urna, vel porta nisi sodales nec. Suspendisse potenti. Curabitur volutpat nunc id metus pretium elementum. 
+O Peteka é um software de gestão de trabalho com ênfase na administração e atribuição de tarefas de maneira sistemática e focado em equipes. O sistema conta com níveis diversos de hierarquias dos usuários, também auxilia no desenvolvimento e monitoramento da performance individual e da equipe, além de proporcionar agilidade na geração de relatórios para gestores. Com o Peteka, as tarefas são definidas dentro dos projetos e são endereçadas a uma pessoa específica da equipe, podendo ser alterada os estados da tarefa atual para acompanhamento de sua conclusão.
 
 ##Requsitos:
 
