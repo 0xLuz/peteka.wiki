@@ -4,7 +4,7 @@
 
 O Peteka é um software de gestão de trabalho com ênfase na administração e atribuição de tarefas de maneira sistemática e focado em equipes. O sistema conta com níveis diversos de hierarquias dos usuários, também auxilia no desenvolvimento e monitoramento da performance individual e da equipe, além de proporcionar agilidade na geração de relatórios para gestores. Com o Peteka, as tarefas são definidas dentro dos projetos e são endereçadas a uma pessoa específica da equipe, podendo ser alterada os estados da tarefa atual para acompanhamento de sua conclusão.
 
-##Requsitos:
+##Requisitos:
 
 - [Requsito 1](https://github.com/JoabMendes/peteka/wiki/requisito-1)
 - [Requsito 2]()
