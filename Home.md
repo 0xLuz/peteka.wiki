@@ -6,10 +6,10 @@ O Peteka é um software de gestão de trabalho com ênfase na administração e 
 
 ##Requisitos:
 
-- [Requsito 1](https://github.com/JoabMendes/peteka/wiki/requisito-1)
-- [Requsito 2]()
-- [Requsito 3]()
-- [Requsito 4]()
+- [Requisito 1](https://github.com/JoabMendes/peteka/wiki/requisito-1)
+- [Requisito 2]()
+- [Requisito 3]()
+- [Requisito 4]()
 - ...
 
 ## Classes do Modelo de domínio
