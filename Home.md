@@ -6,7 +6,7 @@ O Peteka é um software de gestão de trabalho com ênfase na administração e 
 
 ##Requsitos:
 
-- [Requsito 1]()
+- [Requsito 1](https://github.com/JoabMendes/peteka/wiki/requisito-1)
 - [Requsito 2]()
 - [Requsito 3]()
 - [Requsito 4]()
