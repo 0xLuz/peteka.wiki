@@ -11,7 +11,7 @@ O Peteka é um software de gestão de trabalho com ênfase na administração e 
 ## Projeto Badges:
 
 - [License]()
-- [Travis](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Travis-CI)
+- [Travis CI](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Travis-CI)
 - [Heroku]()
 - [Dependencies]()
 - [Coverage]()
