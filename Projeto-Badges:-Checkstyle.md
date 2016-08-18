@@ -1,0 +1,3 @@
+- Inserção de license header em cada arquivo. Uso de plugin “licensechanger” para automação. Adaptação da regex do arquivo checkstyle-header.txt tbm.
+- Remoção de trailing whitespaces através da função format do Netbeans.
+- Dificuldades até agora: Netbeans não oferece ferramentas para formatação em massa.
