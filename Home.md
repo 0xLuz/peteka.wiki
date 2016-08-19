@@ -15,5 +15,6 @@ O Peteka é um software de gestão de trabalho com ênfase na administração e 
 - [Heroku](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Heroku)
 - [Dependencies](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Dependecies)
 - [Coverage](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Coverage)
+- [Checkstyle](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Checkstyle)
 
 
