@@ -1,7 +1,7 @@
-A badge de dependência é fornecida pela aplicação [versioneye](https://www.versioneye.com). Para realizar 
-a configuração necessária for necessário estabelecer a integração do versioneye com o github.
+A badge de dependências é fornecida pela aplicação [versioneye](https://www.versioneye.com). Para realizar 
+a configuração necessária foi preciso estabelecer a integração do versioneye com o github.
 
-Após criar a conta o versioneye oferece uma opção criar projetos para verificação de dependências.
+Após criar a conta o versioneye oferece uma opção de integrar projetos para verificação de dependências.
 Selecionando a adição de projetos é possível escolher o github como a origem do código fonte.
 
 ![Versioneye config](http://i.imgur.com/z2vz9UH.png)
