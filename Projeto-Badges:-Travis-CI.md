@@ -1,11 +1,11 @@
-Para adiconar a badge do Travis CI foi preciso executar dois passos: 
+Para adicionar a badge do Travis CI foi preciso executar dois passos: 
 - A configuração da integração com o repositório peteka no github.
 - Adição do script travis.yml para o travis executar os testes do projeto.
 
 ## Configurando a integração com o Travis CI
 
 Após cadastrar minha conta no [Travis CI](https://travis-ci.org) e autoriar o github. O travis fornece um painel
-de configuração para sincronizar os repositórios em que a integração irá ser implementada. Essa opção só é possível para o usuário que é proprietário do repositório no github. Sendo assim, clicando no botão de ativação a integração com o repositório Peteka realizada.
+de configuração para sincronizar os repositórios em que a integração irá ser implementada. Essa opção só é possível para o usuário que é proprietário do repositório no github. Sendo assim, clicando no botão de ativação a integração com o repositório Peteka foi realizada.
 
 ![Travis Switch](http://i.imgur.com/HRVoVntl.png)
 
