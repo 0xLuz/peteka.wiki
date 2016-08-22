@@ -1,4 +1,4 @@
-Para adicionar a badge do heroku foram realizadas as seguintes estapas:
+Para adicionar a badge do heroku foram realizadas as seguintes etapas:
 
 - Criar conta e app no heroku.
 - Configurar deploy no heroku.
@@ -27,7 +27,7 @@ web: java -Dserver.port=$PORT -Dspring.datasource.url=${JDBC_DATABASE_URL} -Dspr
 Após realizar o merge no branch `master` com essa modificação no projeto, o deploy foi feito automaticamente.
 
 
-A badge do heroku é fornecida pelo `https://heroku-badge.herokuapp.com/` onde o `app` deve ser informado como parâmetro e a página raiz (`root`) da aplicação:
+A badge do heroku é fornecida pelo `https://heroku-badge.herokuapp.com/` onde o `app` deve ser informado como parâmetro, assim como a página raiz (`root`) da aplicação (Caso necessário):
 
  - [https://heroku-badge.herokuapp.com/?app=peteka&root=task.jsf](https://heroku-badge.herokuapp.com/)
 
