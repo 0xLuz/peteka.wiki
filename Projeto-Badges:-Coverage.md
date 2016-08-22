@@ -2,7 +2,7 @@ A badge de cobertura dos testes é fornecida pela aplicação [https://coveralls
 
 ![Coveralls switch](http://i.imgur.com/7tleugO.png)
 
-Depois disso também e feita a configuração no [pom.xml](https://github.com/JoabMendes/peteka/blob/master/pom.xml) e no [travis.yml]() para adicionarmos as configurações dos scripts e dependências de verificações de conbertura.
+Depois disso também deve ser feita também a configuração no [pom.xml](https://github.com/JoabMendes/peteka/blob/master/pom.xml) e no [travis.yml](https://github.com/JoabMendes/peteka/blob/master/.travis.yml) para adicionarmos as configurações dos scripts e dependências de verificações de conbertura.
 
 **Configuração do pom.xml:**
 
