@@ -10,11 +10,11 @@ O Peteka é um software de gestão de trabalho com ênfase na administração e 
 
 ## Projeto Badges:
 
-- [License](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-License)
-- [Travis CI](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Travis-CI)
-- [Heroku](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Heroku)
-- [Dependencies](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Dependencies)
-- [Coverage](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Coverage)
+- [License](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-License) [![License](http://img.shields.io/:license-apache-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
+- [Travis CI](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Travis-CI) [![Build Status](https://travis-ci.org/JoabMendes/peteka.svg?branch=master)](https://travis-ci.org/JoabMendes/peteka)
+- [Heroku](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Heroku) [![Heroku](https://heroku-badge.herokuapp.com/?app=peteka&root=task.jsf)](http://peteka.herokuapp.com/task.jsf)
+- [Dependencies](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Dependencies) [![Versioneye](https://www.versioneye.com/user/projects/579abf5b3815c8004c5f7d52/badge.svg)](https://www.versioneye.com/user/projects/579abf5b3815c8004c5f7d52)
+- [Coverage](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Coverage) [![Coverage Status](https://coveralls.io/repos/github/JoabMendes/peteka/badge.svg?branch=master)](https://coveralls.io/github/JoabMendes/peteka?branch=master)
 - [Checkstyle](https://github.com/JoabMendes/peteka/wiki/Projeto-Badges:-Checkstyle)
 
 
